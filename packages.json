@@ -9,5 +9,11 @@
         "url": "https://github.com/zyf0717/lwbgt",
         "subdir": "r",
         "branch": "*release"
+    },
+    {
+        "package": "rccwbgt",
+        "url": "https://github.com/zyf0717/rccwbgt",
+        "subdir": "r",
+        "branch": "*release"
     }
 ]
